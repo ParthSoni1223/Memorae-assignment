@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+langgraph
+chromadb
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+pandas
+python-dotenv
+pydantic
+whoosh

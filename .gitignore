@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables
+.env
+
+# Markdown Files (Except README)
+*.md
+!README.md
+
+# Project Specific Exclusions
+eval_report.json
+results.json
+telemetry_logs.json
+user_feedback.json

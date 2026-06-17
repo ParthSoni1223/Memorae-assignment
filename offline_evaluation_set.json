@@ -1,0 +1,69 @@
+{
+  "scenario_time": "2026-04-13T03:00:00Z",
+  "test_cases": [
+    {
+      "id": "TC_EXT_001",
+      "query": "What are the latest requirements and status of the hiring rubric?",
+      "expected_facts": [
+        "Status: OVERDUE (Was due Apr 12)",
+        "Rhea requested the senior/junior scoring split by noon today (Apr 13)",
+        "Requirements for Senior AI Engineer: System Design + Evals",
+        "Requirements for Junior AI Engineer: Debugging + Data Sense",
+        "Calibration scheduled for Apr 15 (depends on rubric landing today)"
+      ],
+      "expected_signals_content": [
+        "Hiring rubric was due Apr 12. Please send the senior/junior scoring split by noon",
+        "senior AI engineer loop needs system design + evals, junior needs debugging + data sense",
+        "Interview calibration can happen Apr 15, but only if the rubric lands Apr 13"
+      ]
+    },
+    {
+      "id": "TC_EXT_002",
+      "query": "Summarize the Southridge SOW negotiation status and blockers.",
+      "expected_facts": [
+        "Negotiation Meeting: Apr 14 16:00 IST",
+        "Status: Redlines are promised and overdue (nudged by Priya on Apr 10)",
+        "Legal Status: Clause 8 is now approved and no longer a blocker",
+        "Blocker: Final redlines need to be sent before tomorrow's meeting",
+        "Context: Procurement sponsor Jules reports to Priya's former manager (legal tone matters)"
+      ],
+      "expected_signals_content": [
+        "Southridge SOW negotiation Apr 14 16:00 IST",
+        "Southridge clause 8 is approved now. The SOW is no longer blocked on legal",
+        "Please send final SOW redlines before Apr 14 negotiation",
+        "Southridge procurement sponsor Jules reports to Priya's former manager"
+      ]
+    },
+    {
+      "id": "TC_EXT_003",
+      "query": "What are my upcoming family and personal commitments for the next 3 days?",
+      "expected_facts": [
+        "Mom's Cardiology Appointment: Apr 14 09:00 IST (Needs report summary tonight)",
+        "Apartment Maintenance: Pay before Apr 14 to avoid late fees",
+        "Car Insurance: Renew before Apr 15 18:00 IST",
+        "Pari Parent-Teacher Call: Apr 15 17:30 IST (Karan cannot pick her up, Aarav must leave by 17:20)"
+      ],
+      "expected_signals_content": [
+        "Mom cardiology appointment Apr 14 09:00 IST; send report summary tonight",
+        "Pay the apartment maintenance before Apr 14 or the late fee starts",
+        "Renew car insurance before Apr 15 18:00 IST",
+        "Karan: I cannot pick Pari on Apr 15 after all... leave by 17:20 for the parent-teacher call"
+      ]
+    },
+    {
+      "id": "TC_EXT_004",
+      "query": "Identify all blockers for gaining UIE data room access.",
+      "expected_facts": [
+        "Blocker: Confirmation of which UIE diagrams are 'external-safe'",
+        "Decision Owner: Aarav needs to confirm diagrams for Ravi",
+        "Status: Data room access is NOT waiting on procurement anymore (waiting on diagrams only)",
+        "Context: Nina wants Ravi looped on diagrams to avoid 'architecture sprawl'"
+      ],
+      "expected_signals_content": [
+        "Ravi: Data room access is waiting on external-safe diagrams, not on procurement anymore",
+        "Confirm which UIE diagrams are external-safe",
+        "Nina: Please loop Ravi on external-safe diagrams. He knows which Northstar reviewers are allergic to architecture sprawl"
+      ]
+    }
+  ]
+}
