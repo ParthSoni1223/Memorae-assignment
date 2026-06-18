@@ -25,7 +25,7 @@ class TestMemoraeIntegration(unittest.TestCase):
         self.assertIn('answer', res)
         self.assertIn('reasoning', res)
         self.assertGreater(len(res['answer']), 20, "Answer was too short, likely failed.")
-        self.assertIn('why_selected', res['reasoning'], "Reasoning block missing details.")
+        self.assertIn('why_matters', res['reasoning'], "Reasoning block missing details.")
 
 if __name__ == "__main__":
     unittest.main()

@@ -25,7 +25,7 @@ class TestMemoraeCore(unittest.TestCase):
 
     def test_retrieval_structure(self):
         """Regression: Ensure candidates have required fields for the agent."""
-        candidates = self.retriever.retrieve_candidates("test query", k=30)
+        candidates = self.retriever.retrieve_candidates("test query", plan={}, k=100)
         self.assertGreater(len(candidates), 0)
         for c in candidates:
             self.assertIn('timestamp', c)
