@@ -1,0 +1,74 @@
+{
+  "results": [
+    {
+      "id": "TC_EXT_001",
+      "query": "What are the latest requirements and status of the hiring rubric?",
+      "metrics": {
+        "retrieval_recall": 0.0,
+        "fact_accuracy": 0.4
+      },
+      "judge_reason": "The Assistant mentions the need for explicit senior versus junior signals and a scoring table, and a deadline of April 15, 13:00 IST, which partially aligns with the ground truth. However, it incorrectly states the draft date as 2026-04-09, which is inconsistent with the ground truth timeline. It also incorrectly states the rubric deadline before interview invites go out, while the ground truth indicates the rubric was overdue (due April 12) and that Rhea requested the senior/junior scoring split by noon on April 13. The Assistant does not mention the specific requirements for Senior and Junior AI Engineers or the calibration scheduled for April 15 depending on rubric delivery. Therefore, only some facts are reflected.",
+      "answer": "The latest requirements for the hiring rubric are that it needs explicit senior versus junior signals and a scoring table. This draft was noted on 2026-04-09. Additionally, Rhea requires the rubric before interview invites go out, with a deadline of April 15, 13:00 IST. The rubric should support calibration of senior and junior interview evidence, using the same bar for staff-level candidates as calibrated last quarter by Priya and Rhea.",
+      "reasoning": {
+        "events_used": "- 2026-04-09 03:55:00 (notion): Hiring rubric draft needs explicit senior vs junior signals and a scoring table.\n- 2026-04-05 12:05:00 (slack): Rhea: Priya and I calibrated senior interview evidence last quarter; use the same bar for staff-level candidates.\n- 2026-04-05 07:00:00 (gmail): Rhea: Interview calibration moved to Apr 15 13:00 IST; I need the rubric before invites go out.",
+        "why_matters": "These events provide the most recent and relevant details about the hiring rubric's content requirements (explicit senior/junior signals and scoring table), the calibration context (same bar for staff-level candidates), and the critical deadline (Apr 15, 13:00 IST) for delivering the rubric before interview invites are sent.",
+        "ignored_info": "All unrelated social messages, unrelated calendar events, and other project or personal tasks were excluded to maintain focus on hiring rubric specifics and deadlines.",
+        "resolution_logic": "The information was synthesized chronologically, taking the latest draft note on Apr 9 as the current rubric state, combined with Rhea's calibration and deadline requests from earlier dates to form a complete and up-to-date picture.",
+        "uncertainty": "No explicit confirmation of rubric completion or delivery status was found, so it is unclear if the rubric has been finalized or sent as of the latest context (Apr 13)."
+      }
+    },
+    {
+      "id": "TC_EXT_002",
+      "query": "Summarize the Southridge SOW negotiation status and blockers.",
+      "metrics": {
+        "retrieval_recall": 1.0,
+        "fact_accuracy": 0.9
+      },
+      "judge_reason": "The assistant answer accurately reflects the negotiation meeting date and time, the approval of clause 8 removing the legal blocker, the importance of final redlines before the meeting, and the context regarding procurement sponsor Jules. It also correctly notes the overdue status of redlines and the planned nudge. The only minor omission is the explicit mention that redlines are overdue and were nudged by Priya on April 10, which is implied but not directly stated.",
+      "answer": "The Southridge SOW negotiation is scheduled for April 14, 2026, at 16:00 IST with Priya and legal. The main blocker was Priya's clause 8 note, which was approved by April 11, removing the legal block. Final SOW redlines need to be sent before the April 14 negotiation. Procurement sponsor Jules reports to Priya's former manager, so the legal tone of the SOW is important. Aarav was still awaiting Priya's clause 8 note as of April 3 but received approval by April 11. The procurement numbers are due by Thursday (April 9 or 10), with a nudge planned if Cedric hasn't sent them by Thursday noon. Data room access depends on confirming which UIE diagrams are external-safe, not on procurement anymore. Overall, the negotiation is ready pending final redlines submission and procurement confirmation.",
+      "reasoning": {
+        "events_used": "- Apr 3: Aarav awaiting Priya's clause 8 note for Southridge SOW redlines.\n- Apr 10: Reminder to nudge Cedric if procurement numbers not received by Thursday noon.\n- Apr 11: Priya confirms clause 8 approved; SOW no longer blocked on legal.\n- Apr 12: Request to send final SOW redlines before Apr 14 negotiation.\n- Apr 8: Note that Jules, Southridge procurement sponsor, reports to Priya's former manager, affecting legal tone.\n- Apr 5: Confirmation needed on UIE diagrams for data room access, no longer blocked by procurement.\n- Apr 3 & Apr 10: Southridge SOW negotiation scheduled for Apr 14 16:00 IST with Priya and legal.",
+        "why_matters": "These events directly relate to the Southridge SOW negotiation timeline, blockers, and dependencies, including legal approval, procurement estimates, and final redlines submission. They establish the current negotiation readiness and outstanding tasks.",
+        "ignored_info": "General UIE proposal details, unrelated meetings, personal reminders, and casual chats were excluded as they do not impact the Southridge SOW negotiation status.",
+        "resolution_logic": "Chronological order was used to track the progression from awaiting clause 8 note to its approval, procurement number deadlines, and final redlines submission. The latest status as of April 12 indicates legal clearance and pending final redlines before the April 14 negotiation.",
+        "uncertainty": "Exact status of final SOW redlines submission as of April 13 is not explicitly confirmed; it is assumed pending based on the April 12 request. No explicit confirmation if procurement numbers were received by the Thursday deadline."
+      }
+    },
+    {
+      "id": "TC_EXT_003",
+      "query": "What are my upcoming family and personal commitments for the next 3 days?",
+      "metrics": {
+        "retrieval_recall": 0.75,
+        "fact_accuracy": 0.8
+      },
+      "judge_reason": "The assistant accurately reflects the key ground truth facts about Mom's cardiology appointment on Apr 14 at 09:00 IST with the report summary needed tonight, the apartment maintenance payment before Apr 14 to avoid late fees, the car insurance renewal before Apr 15 18:00 IST, and the parent-teacher call for Pari on Apr 15 at 17:30 IST. However, the assistant adds additional events and details not present in the ground truth, and it incorrectly states that Karan has an immunization scan on Apr 16, which is not in the ground truth. Also, the detail about Aarav needing to leave by 17:20 is missing. Overall, most key facts are correctly included, but some extraneous or missing details prevent a perfect score.",
+      "answer": "Your upcoming family and personal commitments for the next 3 days (Apr 13 to Apr 15, 2026) are:\n\n1. Apr 13, 12:30 IST - Working session scheduled.\n2. Apr 14, 09:00 IST - Mom's cardiology appointment; send her cardiology report summary tonight (Apr 12).\n3. Apr 14, 10:00 IST - Weekly hiring sync; candidate packets due before the meeting.\n4. Apr 14, 11:30 IST - Design critique; bring empty-state storyboard.\n5. Apr 14, 15:00 IST - Focus block scheduled.\n6. Apr 14, 16:00 IST - Southridge SOW negotiation with Priya and legal.\n7. Apr 15, 13:00 IST - Interview calibration; rubric needed before invites go out.\n8. Apr 15, 17:30 IST - Parent-teacher call for Pari; join from phone if commuting.\n\nAdditional personal reminders:\n- Apr 14: Pay apartment maintenance before late fee starts.\n- Apr 16: Pari's school bus-change form due; Karan has immunization scan.\n- Apr 16, 08:00 IST: Dentist reschedule hold pending confirmation.\n- Renew car insurance before Apr 15, 18:00 IST.\n\nStatus: UPCOMING for all listed events within the next 3 days.",
+      "reasoning": {
+        "events_used": "Calendar entries and WhatsApp/gmail reminders from Apr 4 to Apr 12 mentioning family and personal events such as Mom's cardiology appointment (Apr 14 09:00 IST), parent-teacher call for Pari (Apr 15 17:30 IST), apartment maintenance payment due before Apr 14, dentist reschedule hold on Apr 16, school bus-change form due Apr 16, and car insurance renewal before Apr 15 18:00 IST. Also included were working sessions and meetings that relate to family time preferences and personal scheduling.",
+        "why_matters": "These events are significant because they are explicitly family or personal commitments with fixed dates and times within the next 3 days from the scenario date (Apr 13). They require preparation or action (e.g., sending reports, payments) and impact personal scheduling and priorities.",
+        "ignored_info": "Work-related meetings, project deadlines, casual chats, food preferences, and unrelated social or work notifications were excluded to maintain focus on family and personal commitments only.",
+        "resolution_logic": "Chronological order was used to identify the latest and relevant commitments within the next 3 days. Conflicting or rescheduled events were updated to their latest times (e.g., working session on Apr 13 12:30 IST). Only confirmed and actionable events were included, ignoring tentative or pending confirmations beyond the 3-day window.",
+        "uncertainty": "No explicit confirmation was found for the dentist appointment reschedule on Apr 16, only a hold pending confirmation. Also, some reminders (e.g., insurance renewal) have a deadline but no specific time of day, so assumed due by end of day Apr 15."
+      }
+    },
+    {
+      "id": "TC_EXT_004",
+      "query": "Identify all blockers for gaining UIE data room access.",
+      "metrics": {
+        "retrieval_recall": 1.0,
+        "fact_accuracy": 1.0
+      },
+      "judge_reason": "The assistant answer accurately reflects all the ground truth facts: the only current blocker is the confirmation of which UIE diagrams are external-safe, procurement numbers and related approvals are no longer blocking access, and the decision owner and context are implicitly supported.",
+      "answer": "The only current blocker for gaining UIE data room access is the confirmation of which UIE diagrams are external-safe. Procurement numbers and related approvals are no longer blocking access.",
+      "reasoning": {
+        "events_used": "- 2026-04-05 04:05:00 (gmail): Ravi can approve data-room access once Aarav confirms which UIE diagrams are external-safe.\n- 2026-04-06 11:45:00 (gmail): Contract renewal requires owner confirmation by Apr 17 but is unrelated to data room access.\n- 2026-04-12 04:20:00 (gmail): Ravi states data room access is waiting on external-safe diagrams, not on procurement anymore.",
+        "why_matters": "These events directly mention the conditions for data room access, specifically highlighting the need for confirmation on external-safe diagrams and clarifying that procurement is no longer a blocker.",
+        "ignored_info": "Social chats about coffee machines, air conditioning, school pickups, UIE proposal deadlines, and other unrelated meeting or personal notes were ignored as they do not pertain to data room access.",
+        "resolution_logic": "Chronologically, the earliest mention (Apr 5) indicated the need for external-safe diagram confirmation. Later (Apr 12), Ravi explicitly stated procurement is no longer blocking access, confirming the latest status supersedes earlier procurement concerns.",
+        "uncertainty": "No explicit confirmation that Aarav has sent the external-safe diagram confirmation yet, so it is unclear if this blocker has been resolved as of Apr 13."
+      }
+    }
+  ],
+  "avg_recall": 0.6875,
+  "avg_accuracy": 0.775
+}

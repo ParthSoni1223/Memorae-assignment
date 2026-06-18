@@ -1,0 +1,2164 @@
+[
+  {
+    "query": "What should I focus on today?",
+    "answer": "Today, Monday April 13, 2026, you should focus primarily on completing and sending the UIE proposal v3 to Nina by 15:00 IST. This proposal must include the migration timeline, rollout risks, rollback plan, and failure modes, formatted as a one-page decision memo with the recommendation first and tradeoffs second. You have a working session scheduled at 12:30 IST and a UIE proposal review with Nina at 14:30 IST. Additionally, prepare for the Engineering leadership standup at 09:30 IST, which includes discussion of the UIE rollout date. Also, attend the ELT prep meeting at 15:30 IST where Nina will discuss UIE risk if she receives the appendix at least one hour prior. Avoid back-to-back calls without buffers and keep Monday mornings clear for deep work until 11:00 IST. Other tasks include reviewing and closing the staging incident prevention section and handling any urgent customer or team notes with clear next actions.",
+    "selected_context": [
+      {
+        "timestamp": "2026-04-01 04:45:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I promised Nina the UIE proposal v3 by Friday Apr 10 15:00 IST; it needs migration timeline, rollout risks, and a rollback plan."
+      },
+      {
+        "timestamp": "2026-04-01 05:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Keep Monday mornings clear for deep work; Slack after 11 unless Nina or production is on fire."
+      },
+      {
+        "timestamp": "2026-04-01 06:05:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Anyone want the extra sandwich in the pantry fridge?"
+      },
+      {
+        "timestamp": "2026-04-01 08:33:00+00:00",
+        "source": "slack",
+        "content": "#random Anika: Which room has the least aggressive air conditioning?"
+      },
+      {
+        "timestamp": "2026-04-01 08:35:00+00:00",
+        "source": "gmail",
+        "content": "Nina <nina@northstar.example>: Can you send the UIE proposal before Monday ELT? I need the risk section, not a teaser deck."
+      },
+      {
+        "timestamp": "2026-04-01 10:30:00+00:00",
+        "source": "gmail",
+        "content": "Newsletter: five links about AI agents, three of which are probably the same article."
+      },
+      {
+        "timestamp": "2026-04-01 12:00:00+00:00",
+        "source": "slack",
+        "content": "#uieng Aarav: I prefer one-page decision memos over decks for UIE. Put the recommendation first, tradeoffs second."
+      },
+      {
+        "timestamp": "2026-04-01 13:14:00+00:00",
+        "source": "slack",
+        "content": "#random Cedric: Which room has the least aggressive air conditioning?"
+      },
+      {
+        "timestamp": "2026-04-01 14:30:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Aarav, I still need your feedback on onboarding empty states before I cut the prototype Wednesday."
+      },
+      {
+        "timestamp": "2026-04-01 16:45:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: The elevator skipped 7 twice. I am choosing not to take it personally."
+      },
+      {
+        "timestamp": "2026-04-01 23:18:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For status updates, lead with customer impact."
+      },
+      {
+        "timestamp": "2026-04-02 01:47:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Lunch is late today."
+      },
+      {
+        "timestamp": "2026-04-02 03:39:00+00:00",
+        "source": "gmail",
+        "content": "Anika: Friendly nudge on the export screenshots."
+      },
+      {
+        "timestamp": "2026-04-02 03:50:00+00:00",
+        "source": "calendar",
+        "content": "Focus block Apr 11 18:00 IST for UIE risk table."
+      },
+      {
+        "timestamp": "2026-04-02 05:18:00+00:00",
+        "source": "slack",
+        "content": "#random Jules: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-02 05:40:00+00:00",
+        "source": "sms",
+        "content": "Delivery update: your order is out for delivery between 14:00 and 16:00."
+      },
+      {
+        "timestamp": "2026-04-02 06:08:00+00:00",
+        "source": "notion",
+        "content": "Collect final owner names for launch checklist."
+      },
+      {
+        "timestamp": "2026-04-02 07:15:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: No cilantro in lunch orders, please. It ruins the whole afternoon for me."
+      },
+      {
+        "timestamp": "2026-04-02 09:00:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: I can sanity-check the onboarding flow; I led the old Capsule onboarding team before consulting here."
+      },
+      {
+        "timestamp": "2026-04-02 13:25:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: essay about why meeting notes should have fewer adjectives."
+      },
+      {
+        "timestamp": "2026-04-02 15:05:00+00:00",
+        "source": "calendar",
+        "content": "Engineering leadership standup Apr 13 09:30 IST. Agenda includes ingest latency and UIE rollout date."
+      },
+      {
+        "timestamp": "2026-04-03 02:09:00+00:00",
+        "source": "gmail",
+        "content": "Anika: Friendly nudge on the redlines."
+      },
+      {
+        "timestamp": "2026-04-03 04:30:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Draft reply to Southridge SOW. We promised redlines Friday and I still need Priya's clause 8 note."
+      },
+      {
+        "timestamp": "2026-04-03 05:45:00+00:00",
+        "source": "notion",
+        "content": "Aarav writes best before calls; avoid scheduling proposal drafting blocks after 16:00."
+      },
+      {
+        "timestamp": "2026-04-03 08:10:00+00:00",
+        "source": "reminder",
+        "content": "Renew car insurance before Apr 15 18:00 IST. Portal locks renewals during overnight maintenance."
+      },
+      {
+        "timestamp": "2026-04-03 14:10:00+00:00",
+        "source": "slack",
+        "content": "#music Dev: Today's focus playlist is mostly piano and suspiciously loud drums."
+      },
+      {
+        "timestamp": "2026-04-03 18:34:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-03 21:05:00+00:00",
+        "source": "slack",
+        "content": "#random Jules: Thanks, resolved."
+      },
+      {
+        "timestamp": "2026-04-04 01:03:00+00:00",
+        "source": "gmail",
+        "content": "Ops Calendar: Updated invite attached for demo prep."
+      },
+      {
+        "timestamp": "2026-04-04 03:55:00+00:00",
+        "source": "whatsapp",
+        "content": "Pari's school bus-change form is due Apr 16; Karan has the immunization scan."
+      },
+      {
+        "timestamp": "2026-04-04 05:15:00+00:00",
+        "source": "calendar",
+        "content": "Parent-teacher call for Pari Apr 15 17:30 IST. Join from phone if still commuting."
+      },
+      {
+        "timestamp": "2026-04-04 06:22:00+00:00",
+        "source": "notion",
+        "content": "Aarav prefers agenda-first meetings."
+      },
+      {
+        "timestamp": "2026-04-04 06:30:00+00:00",
+        "source": "gmail",
+        "content": "Aarav to Nina: I will keep UIE crisp; you said you prefer a recommendation plus the two strongest risks."
+      },
+      {
+        "timestamp": "2026-04-04 09:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Priya: The chai place downstairs has cardamom back."
+      },
+      {
+        "timestamp": "2026-04-04 16:05:00+00:00",
+        "source": "gmail",
+        "content": "Workspace digest: 12 documents were updated this week. No action requested."
+      },
+      {
+        "timestamp": "2026-04-05 05:25:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I hate back-to-back calls without ten minutes to reset. Please keep buffers when possible."
+      },
+      {
+        "timestamp": "2026-04-05 10:15:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I owe Mom the cardiology report summary before her Tuesday appointment."
+      },
+      {
+        "timestamp": "2026-04-05 11:51:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Please avoid late-night calls unless there is a real deadline."
+      },
+      {
+        "timestamp": "2026-04-05 12:03:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to handle insurance renewal before it slips again."
+      },
+      {
+        "timestamp": "2026-04-05 12:05:00+00:00",
+        "source": "slack",
+        "content": "#finance Rhea: Priya and I calibrated senior interview evidence last quarter; use the same bar for staff-level candidates."
+      },
+      {
+        "timestamp": "2026-04-05 15:50:00+00:00",
+        "source": "notion",
+        "content": "Random note: try the new dosa place near Gate 3 when there is no lunch rush."
+      },
+      {
+        "timestamp": "2026-04-05 16:53:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For customer notes, lead with decision needed."
+      },
+      {
+        "timestamp": "2026-04-05 19:10:00+00:00",
+        "source": "gmail",
+        "content": "Newsletter: async work links for the week."
+      },
+      {
+        "timestamp": "2026-04-06 04:20:00+00:00",
+        "source": "slack",
+        "content": "#growth Sonal: Can you send the Q2 launch checklist by EOD? I need owners, not just phases."
+      },
+      {
+        "timestamp": "2026-04-06 05:40:00+00:00",
+        "source": "calendar",
+        "content": "Mom cardiology appointment Apr 14 09:00 IST; send report summary tonight."
+      },
+      {
+        "timestamp": "2026-04-06 09:05:00+00:00",
+        "source": "gmail",
+        "content": "Promo: last day for the productivity webinar replay and certificate download."
+      },
+      {
+        "timestamp": "2026-04-06 16:40:00+00:00",
+        "source": "slack",
+        "content": "#random Jules: Found a typo in the cafeteria sign and now I cannot unsee it."
+      },
+      {
+        "timestamp": "2026-04-06 20:00:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 15:00 IST."
+      },
+      {
+        "timestamp": "2026-04-07 05:10:00+00:00",
+        "source": "calendar",
+        "content": "Apartment maintenance visit Apr 12 11:00 IST. Someone needs to be home."
+      },
+      {
+        "timestamp": "2026-04-07 06:50:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Friday evenings are family time unless a customer deadline is truly immovable."
+      },
+      {
+        "timestamp": "2026-04-07 07:54:00+00:00",
+        "source": "calendar",
+        "content": "Working session scheduled for Apr 13 12:30 IST."
+      },
+      {
+        "timestamp": "2026-04-07 08:25:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: I need the senior/junior scoring split by Apr 12 so recruiting can schedule interviews next week."
+      },
+      {
+        "timestamp": "2026-04-07 11:59:00+00:00",
+        "source": "gmail",
+        "content": "Northstar Assistant: Updated invite attached for calibration."
+      },
+      {
+        "timestamp": "2026-04-07 12:00:00+00:00",
+        "source": "whatsapp",
+        "content": "Anika: Found the missing HDMI cable. It was in the snack drawer somehow."
+      },
+      {
+        "timestamp": "2026-04-07 15:20:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Please close the staging incident doc today. Postmortem is still blank under prevention."
+      },
+      {
+        "timestamp": "2026-04-07 23:51:00+00:00",
+        "source": "sms",
+        "content": "Package delivered to front desk."
+      },
+      {
+        "timestamp": "2026-04-08 01:04:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to handle school upload before it slips again."
+      },
+      {
+        "timestamp": "2026-04-08 05:35:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Design critique is Tue Apr 14 11:30 IST. Please bring the empty-state storyboard, not just screenshots."
+      },
+      {
+        "timestamp": "2026-04-08 07:10:00+00:00",
+        "source": "notion",
+        "content": "Nina dislikes architecture-heavy docs; she reads risk, rollout plan, and decision owner first."
+      },
+      {
+        "timestamp": "2026-04-08 13:34:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: a long note-taking app comparison."
+      },
+      {
+        "timestamp": "2026-04-08 14:45:00+00:00",
+        "source": "gmail",
+        "content": "Webinar reminder: join us for a panel on distributed teams and asynchronous rituals."
+      },
+      {
+        "timestamp": "2026-04-08 23:22:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: calendar color theory."
+      },
+      {
+        "timestamp": "2026-04-09 03:55:00+00:00",
+        "source": "notion",
+        "content": "Hiring rubric draft needs explicit senior vs junior signals and a scoring table."
+      },
+      {
+        "timestamp": "2026-04-09 05:30:00+00:00",
+        "source": "calendar",
+        "content": "Weekly hiring sync Apr 14 10:00 IST; candidate packets due before the meeting."
+      },
+      {
+        "timestamp": "2026-04-09 06:40:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I like reminders with a concrete next action, not just 'work on proposal'."
+      },
+      {
+        "timestamp": "2026-04-09 07:55:00+00:00",
+        "source": "slack",
+        "content": "#uieng Aarav: Ignore my earlier deadline note. UIE proposal is now due Monday Apr 13 15:00 IST, not Friday Apr 10."
+      },
+      {
+        "timestamp": "2026-04-09 08:35:00+00:00",
+        "source": "calendar",
+        "content": "Calendar update: UIE proposal review with Nina moved from Apr 10 16:00 to Apr 13 14:30 IST. Location: Northstar Meet."
+      },
+      {
+        "timestamp": "2026-04-09 10:56:00+00:00",
+        "source": "whatsapp",
+        "content": "Maya: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-09 13:43:00+00:00",
+        "source": "gmail",
+        "content": "Ops Calendar: Updated invite attached for vendor renewal."
+      },
+      {
+        "timestamp": "2026-04-09 14:46:00+00:00",
+        "source": "gmail",
+        "content": "Promo: webinar replay expires tomorrow."
+      },
+      {
+        "timestamp": "2026-04-09 15:10:00+00:00",
+        "source": "whatsapp",
+        "content": "Priya: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-10 03:20:00+00:00",
+        "source": "slack",
+        "content": "#random Dev: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-10 04:04:00+00:00",
+        "source": "whatsapp",
+        "content": "Sonal: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-10 04:10:00+00:00",
+        "source": "gmail",
+        "content": "Priya: Friendly nudge on the Southridge redlines you said you would send this week."
+      },
+      {
+        "timestamp": "2026-04-10 09:40:00+00:00",
+        "source": "slack",
+        "content": "#infra Dev: Ingest migration review moved to Monday 11:00 IST because Arun is out Tuesday."
+      },
+      {
+        "timestamp": "2026-04-10 11:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: If Cedric hasn't sent final procurement numbers by Thursday noon, nudge him again."
+      },
+      {
+        "timestamp": "2026-04-10 13:30:00+00:00",
+        "source": "whatsapp",
+        "content": "Sonal: If anyone sees a blue notebook, it is mine. Or maybe not mine."
+      },
+      {
+        "timestamp": "2026-04-10 15:00:00+00:00",
+        "source": "slack",
+        "content": "#random Aarav: Default me to vegetarian lunch. Paneer is fine, mushroom is not."
+      },
+      {
+        "timestamp": "2026-04-10 15:31:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: essay about meeting notes."
+      },
+      {
+        "timestamp": "2026-04-10 17:28:00+00:00",
+        "source": "sms",
+        "content": "Your ride receipt is ready."
+      },
+      {
+        "timestamp": "2026-04-11 00:04:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 12:30 IST."
+      },
+      {
+        "timestamp": "2026-04-11 04:15:00+00:00",
+        "source": "slack",
+        "content": "#legal Priya: Southridge clause 8 is approved now. The SOW is no longer blocked on legal."
+      },
+      {
+        "timestamp": "2026-04-11 05:35:00+00:00",
+        "source": "notion",
+        "content": "Add failure modes to the UIE proposal before Nina review."
+      },
+      {
+        "timestamp": "2026-04-11 07:15:00+00:00",
+        "source": "gmail",
+        "content": "Northstar ELT Assistant: Nina will discuss UIE risk at Apr 13 15:30 IST ELT prep if she receives the appendix first."
+      },
+      {
+        "timestamp": "2026-04-11 08:00:00+00:00",
+        "source": "gmail",
+        "content": "Northstar ELT Assistant: Please send Nina the UIE appendix at least one hour before ELT prep."
+      },
+      {
+        "timestamp": "2026-04-11 09:25:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Ravi will answer faster if the ask comes from Nina's thread, not a fresh DM."
+      },
+      {
+        "timestamp": "2026-04-11 11:45:00+00:00",
+        "source": "slack",
+        "content": "#product Maya: Need the empty-state copy choices by Tuesday morning or I will pick the safest default."
+      },
+      {
+        "timestamp": "2026-04-11 13:30:00+00:00",
+        "source": "calendar",
+        "content": "Calendar cancellation: Apr 12 UIE work block removed. Conflict with apartment maintenance visit."
+      },
+      {
+        "timestamp": "2026-04-11 14:36:00+00:00",
+        "source": "gmail",
+        "content": "Workspace digest: no action requested."
+      },
+      {
+        "timestamp": "2026-04-11 15:10:00+00:00",
+        "source": "slack",
+        "content": "#random Cedric: Monsoon clouds look cinematic from the east conference room."
+      },
+      {
+        "timestamp": "2026-04-11 17:13:00+00:00",
+        "source": "slack",
+        "content": "#random Sonal: Lunch is late today."
+      },
+      {
+        "timestamp": "2026-04-11 17:24:00+00:00",
+        "source": "notion",
+        "content": "Aarav does not want duplicate pings across Slack and WhatsApp."
+      },
+      {
+        "timestamp": "2026-04-11 19:27:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-12 04:20:00+00:00",
+        "source": "gmail",
+        "content": "Ravi: Data room access is waiting on external-safe diagrams, not on procurement anymore."
+      },
+      {
+        "timestamp": "2026-04-12 05:15:00+00:00",
+        "source": "gmail",
+        "content": "Southridge procurement: Please send final SOW redlines before Apr 14 negotiation."
+      },
+      {
+        "timestamp": "2026-04-12 06:30:00+00:00",
+        "source": "slack",
+        "content": "#demo Anika: Please follow up after the admin export demo with screenshots and role-permission notes."
+      },
+      {
+        "timestamp": "2026-04-12 07:20:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Staging incident prevention section now has draft bullets; Aarav only needs to review and close."
+      },
+      {
+        "timestamp": "2026-04-12 08:50:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Upload reimbursement receipts from the Northstar trip before finance closes the April batch."
+      },
+      {
+        "timestamp": "2026-04-12 10:00:00+00:00",
+        "source": "whatsapp",
+        "content": "Mom: Karan said you are juggling too much this week. He can do pharmacy pickup, not school pickup."
+      },
+      {
+        "timestamp": "2026-04-12 11:30:00+00:00",
+        "source": "notion",
+        "content": "After UIE proposal delivery, create an internal FAQ from the objections Nina raises."
+      },
+      {
+        "timestamp": "2026-04-12 11:46:00+00:00",
+        "source": "slack",
+        "content": "#team Priya: Can we move standup by 30 minutes? Calendar is messy today."
+      },
+      {
+        "timestamp": "2026-04-12 13:45:00+00:00",
+        "source": "gmail",
+        "content": "Receipt from City Beans for INR 310."
+      },
+      {
+        "timestamp": "2026-04-12 15:00:00+00:00",
+        "source": "gmail",
+        "content": "Aarav to Rhea: For junior interviews, I want a debugging exercise before any system design talk."
+      },
+      {
+        "timestamp": "2026-04-13 00:09:00+00:00",
+        "source": "slack",
+        "content": "#random Nina: Which room has the least aggressive air conditioning?"
+      }
+    ],
+    "reasoning": {
+      "events_used": "Key events include the updated UIE proposal deadline moved to Monday Apr 13 15:00 IST (2026-04-09 07:55), the UIE proposal review with Nina at 14:30 IST (2026-04-09 08:35), the working session at 12:30 IST (2026-04-07 07:54), the Engineering leadership standup at 09:30 IST (2026-04-02 15:05), and the ELT prep meeting at 15:30 IST (2026-04-11 07:15 and 08:00). Also, Monday morning deep work preference until 11:00 IST (2026-04-01 05:20) and the staging incident doc review (2026-04-12 07:20).",
+      "why_matters": "These events define your critical deadlines and meetings for today, especially the UIE proposal delivery and review, which is a high-priority deliverable with specific content and format requirements. The morning deep work block and meeting schedule guide your time management. The staging incident doc review is a pending task requiring closure. Other social or unrelated messages were deprioritized to maintain focus on work-critical items.",
+      "ignored_info": "Social chats about coffee machines, lunch delays, casual Slack channel moves, and non-urgent reminders (e.g., insurance renewal, school forms) were ignored as they do not impact today's primary work focus. Personal preferences like lunch orders and family time were noted but are secondary to today's deadlines.",
+      "resolution_logic": "The latest deadline for the UIE proposal supersedes the earlier Apr 10 deadline. Meeting times and prep instructions were taken from the most recent calendar and email updates. Conflicting calendar blocks (e.g., Apr 12 UIE work block canceled) were accounted for to avoid scheduling conflicts. Preference for one-page memos and content focus was taken from the latest direct communications with Nina and Aarav's notes.",
+      "uncertainty": "No explicit mention of other urgent tasks for today beyond the UIE proposal and scheduled meetings. It is unclear if the staging incident doc review requires immediate action today or can be deferred slightly. No updates on the status of the Southridge SOW or other deliverables for today were found."
+    }
+  },
+  {
+    "query": "What commitments am I at risk of missing?",
+    "answer": "You are at risk of missing the following commitments as of 2026-04-13T03:00:00Z:\n\n1. UIE proposal v3 due Monday Apr 13 15:00 IST (today). It must include migration timeline, rollout risks, rollback plan, and failure modes. Nina expects a crisp recommendation plus two strongest risks, and the appendix with data retention, SOC2 wording, and procurement estimate. The review meeting with Nina is scheduled Apr 13 14:30 IST. Status: DUE TODAY.\n\n2. Upload reimbursement receipts from the Northstar trip before finance closes the April batch. No exact deadline given but implied urgency. Status: OVERDUE or UPCOMING depending on finance close date.\n\n3. Close the staging incident postmortem prevention section today (Apr 13). Status: DUE TODAY.\n\n4. Send the sanitized UIE diagram before the next sync (sync date not specified but likely imminent). Status: UPCOMING.\n\n5. Handle school upload task mentioned as needing attention before it slips again. No exact deadline but flagged as at risk. Status: OVERDUE or UPCOMING.\n\n6. Pay apartment maintenance before Apr 14 to avoid late fee. Status: DUE TODAY.\n\n7. Southridge SOW final redlines due before Apr 14 negotiation (scheduled Apr 14 16:00 IST). Status: UPCOMING.\n\n8. Send school payment receipt before forgetting again (no exact deadline but flagged as at risk). Status: OVERDUE or UPCOMING.\n\n9. Confirm which UIE diagrams are external-safe for Ravi to approve data-room access. Status: OVERDUE or UPCOMING.\n\n10. Send Q2 launch checklist with owner names by EOD Apr 6 (already past, so overdue). Status: OVERDUE.\n\n11. Interview rubric for senior/junior scoring split due Apr 12 (already past). Status: OVERDUE.\n\n12. Interview calibration rubric needed before Apr 15. Status: UPCOMING.\n\nSummary: The most critical and immediate risk is missing the UIE proposal v3 delivery and review today (Apr 13). Several other tasks are overdue or imminent, including finance receipts, incident postmortem closure, apartment maintenance payment, and Southridge SOW redlines before Apr 14 negotiation.",
+    "selected_context": [
+      {
+        "timestamp": "2026-04-01 04:45:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I promised Nina the UIE proposal v3 by Friday Apr 10 15:00 IST; it needs migration timeline, rollout risks, and a rollback plan."
+      },
+      {
+        "timestamp": "2026-04-01 05:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Keep Monday mornings clear for deep work; Slack after 11 unless Nina or production is on fire."
+      },
+      {
+        "timestamp": "2026-04-01 06:05:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Anyone want the extra sandwich in the pantry fridge?"
+      },
+      {
+        "timestamp": "2026-04-01 08:35:00+00:00",
+        "source": "gmail",
+        "content": "Nina <nina@northstar.example>: Can you send the UIE proposal before Monday ELT? I need the risk section, not a teaser deck."
+      },
+      {
+        "timestamp": "2026-04-01 14:30:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Aarav, I still need your feedback on onboarding empty states before I cut the prototype Wednesday."
+      },
+      {
+        "timestamp": "2026-04-01 15:27:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For incident reviews, lead with specific evidence."
+      },
+      {
+        "timestamp": "2026-04-01 16:45:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: The elevator skipped 7 twice. I am choosing not to take it personally."
+      },
+      {
+        "timestamp": "2026-04-01 23:18:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For status updates, lead with customer impact."
+      },
+      {
+        "timestamp": "2026-04-02 01:47:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Lunch is late today."
+      },
+      {
+        "timestamp": "2026-04-02 03:50:00+00:00",
+        "source": "calendar",
+        "content": "Focus block Apr 11 18:00 IST for UIE risk table."
+      },
+      {
+        "timestamp": "2026-04-02 04:15:00+00:00",
+        "source": "notion",
+        "content": "UIE appendix still missing data retention answer, SOC2 wording, and procurement estimate."
+      },
+      {
+        "timestamp": "2026-04-02 05:18:00+00:00",
+        "source": "slack",
+        "content": "#random Jules: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-02 06:08:00+00:00",
+        "source": "notion",
+        "content": "Collect final owner names for launch checklist."
+      },
+      {
+        "timestamp": "2026-04-02 07:15:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: No cilantro in lunch orders, please. It ruins the whole afternoon for me."
+      },
+      {
+        "timestamp": "2026-04-02 09:00:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: I can sanity-check the onboarding flow; I led the old Capsule onboarding team before consulting here."
+      },
+      {
+        "timestamp": "2026-04-02 11:05:00+00:00",
+        "source": "gmail",
+        "content": "Cedric <cedric@northstar.example>: Procurement numbers for UIE are due Thursday; tell me if you need license assumptions."
+      },
+      {
+        "timestamp": "2026-04-02 13:25:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: essay about why meeting notes should have fewer adjectives."
+      },
+      {
+        "timestamp": "2026-04-02 15:05:00+00:00",
+        "source": "calendar",
+        "content": "Engineering leadership standup Apr 13 09:30 IST. Agenda includes ingest latency and UIE rollout date."
+      },
+      {
+        "timestamp": "2026-04-02 19:23:00+00:00",
+        "source": "slack",
+        "content": "#growth Dev: Aarav, can you send the owner table before the next sync?"
+      },
+      {
+        "timestamp": "2026-04-03 02:09:00+00:00",
+        "source": "gmail",
+        "content": "Anika: Friendly nudge on the redlines."
+      },
+      {
+        "timestamp": "2026-04-03 04:30:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Draft reply to Southridge SOW. We promised redlines Friday and I still need Priya's clause 8 note."
+      },
+      {
+        "timestamp": "2026-04-03 05:45:00+00:00",
+        "source": "notion",
+        "content": "Aarav writes best before calls; avoid scheduling proposal drafting blocks after 16:00."
+      },
+      {
+        "timestamp": "2026-04-03 07:30:00+00:00",
+        "source": "gmail",
+        "content": "Receipt from City Beans for INR 260."
+      },
+      {
+        "timestamp": "2026-04-03 10:00:00+00:00",
+        "source": "calendar",
+        "content": "Southridge SOW negotiation Apr 14 16:00 IST with Priya and legal."
+      },
+      {
+        "timestamp": "2026-04-03 12:25:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: Brother privileges include school pickups, but not finding documents in your Downloads folder."
+      },
+      {
+        "timestamp": "2026-04-03 18:34:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-03 21:05:00+00:00",
+        "source": "slack",
+        "content": "#random Jules: Thanks, resolved."
+      },
+      {
+        "timestamp": "2026-04-04 01:03:00+00:00",
+        "source": "gmail",
+        "content": "Ops Calendar: Updated invite attached for demo prep."
+      },
+      {
+        "timestamp": "2026-04-04 03:55:00+00:00",
+        "source": "whatsapp",
+        "content": "Pari's school bus-change form is due Apr 16; Karan has the immunization scan."
+      },
+      {
+        "timestamp": "2026-04-04 05:15:00+00:00",
+        "source": "calendar",
+        "content": "Parent-teacher call for Pari Apr 15 17:30 IST. Join from phone if still commuting."
+      },
+      {
+        "timestamp": "2026-04-04 06:22:00+00:00",
+        "source": "notion",
+        "content": "Aarav prefers agenda-first meetings."
+      },
+      {
+        "timestamp": "2026-04-04 06:30:00+00:00",
+        "source": "gmail",
+        "content": "Aarav to Nina: I will keep UIE crisp; you said you prefer a recommendation plus the two strongest risks."
+      },
+      {
+        "timestamp": "2026-04-04 09:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Priya: The chai place downstairs has cardamom back."
+      },
+      {
+        "timestamp": "2026-04-04 13:35:00+00:00",
+        "source": "gmail",
+        "content": "Nina: Please loop Ravi on external-safe diagrams. He knows which Northstar reviewers are allergic to architecture sprawl."
+      },
+      {
+        "timestamp": "2026-04-04 16:05:00+00:00",
+        "source": "gmail",
+        "content": "Workspace digest: 12 documents were updated this week. No action requested."
+      },
+      {
+        "timestamp": "2026-04-05 04:05:00+00:00",
+        "source": "gmail",
+        "content": "Ravi <ravi@northstar.example>: I can approve data-room access once Aarav confirms which UIE diagrams are external-safe."
+      },
+      {
+        "timestamp": "2026-04-05 07:00:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: Interview calibration moved to Apr 15 13:00 IST; I need the rubric before invites go out."
+      },
+      {
+        "timestamp": "2026-04-05 08:09:00+00:00",
+        "source": "notion",
+        "content": "Confirm which UIE diagrams are external-safe."
+      },
+      {
+        "timestamp": "2026-04-05 10:15:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I owe Mom the cardiology report summary before her Tuesday appointment."
+      },
+      {
+        "timestamp": "2026-04-05 11:51:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Please avoid late-night calls unless there is a real deadline."
+      },
+      {
+        "timestamp": "2026-04-05 12:03:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to handle insurance renewal before it slips again."
+      },
+      {
+        "timestamp": "2026-04-05 15:50:00+00:00",
+        "source": "notion",
+        "content": "Random note: try the new dosa place near Gate 3 when there is no lunch rush."
+      },
+      {
+        "timestamp": "2026-04-05 16:53:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For customer notes, lead with decision needed."
+      },
+      {
+        "timestamp": "2026-04-05 19:10:00+00:00",
+        "source": "gmail",
+        "content": "Newsletter: async work links for the week."
+      },
+      {
+        "timestamp": "2026-04-06 04:20:00+00:00",
+        "source": "slack",
+        "content": "#growth Sonal: Can you send the Q2 launch checklist by EOD? I need owners, not just phases."
+      },
+      {
+        "timestamp": "2026-04-06 09:05:00+00:00",
+        "source": "gmail",
+        "content": "Promo: last day for the productivity webinar replay and certificate download."
+      },
+      {
+        "timestamp": "2026-04-06 11:45:00+00:00",
+        "source": "gmail",
+        "content": "Legal Desk: Contract renewal for VectorDB Pro requires owner confirmation by Apr 17."
+      },
+      {
+        "timestamp": "2026-04-06 16:40:00+00:00",
+        "source": "slack",
+        "content": "#random Jules: Found a typo in the cafeteria sign and now I cannot unsee it."
+      },
+      {
+        "timestamp": "2026-04-07 03:45:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Pay the apartment maintenance before Apr 14 or the late fee starts."
+      },
+      {
+        "timestamp": "2026-04-07 05:10:00+00:00",
+        "source": "calendar",
+        "content": "Apartment maintenance visit Apr 12 11:00 IST. Someone needs to be home."
+      },
+      {
+        "timestamp": "2026-04-07 06:50:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Friday evenings are family time unless a customer deadline is truly immovable."
+      },
+      {
+        "timestamp": "2026-04-07 07:54:00+00:00",
+        "source": "calendar",
+        "content": "Working session scheduled for Apr 13 12:30 IST."
+      },
+      {
+        "timestamp": "2026-04-07 08:25:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: I need the senior/junior scoring split by Apr 12 so recruiting can schedule interviews next week."
+      },
+      {
+        "timestamp": "2026-04-07 12:00:00+00:00",
+        "source": "whatsapp",
+        "content": "Anika: Found the missing HDMI cable. It was in the snack drawer somehow."
+      },
+      {
+        "timestamp": "2026-04-07 15:20:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Please close the staging incident doc today. Postmortem is still blank under prevention."
+      },
+      {
+        "timestamp": "2026-04-08 01:04:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to handle school upload before it slips again."
+      },
+      {
+        "timestamp": "2026-04-08 07:10:00+00:00",
+        "source": "notion",
+        "content": "Nina dislikes architecture-heavy docs; she reads risk, rollout plan, and decision owner first."
+      },
+      {
+        "timestamp": "2026-04-08 08:55:00+00:00",
+        "source": "slack",
+        "content": "#team Dev: Aarav, can you add owner names to the launch checklist before standup?"
+      },
+      {
+        "timestamp": "2026-04-08 11:10:00+00:00",
+        "source": "gmail",
+        "content": "Receipt attached for your recent purchase."
+      },
+      {
+        "timestamp": "2026-04-08 13:34:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: a long note-taking app comparison."
+      },
+      {
+        "timestamp": "2026-04-08 14:45:00+00:00",
+        "source": "gmail",
+        "content": "Webinar reminder: join us for a panel on distributed teams and asynchronous rituals."
+      },
+      {
+        "timestamp": "2026-04-09 03:55:00+00:00",
+        "source": "notion",
+        "content": "Hiring rubric draft needs explicit senior vs junior signals and a scoring table."
+      },
+      {
+        "timestamp": "2026-04-09 05:30:00+00:00",
+        "source": "calendar",
+        "content": "Weekly hiring sync Apr 14 10:00 IST; candidate packets due before the meeting."
+      },
+      {
+        "timestamp": "2026-04-09 06:40:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I like reminders with a concrete next action, not just 'work on proposal'."
+      },
+      {
+        "timestamp": "2026-04-09 07:55:00+00:00",
+        "source": "slack",
+        "content": "#uieng Aarav: Ignore my earlier deadline note. UIE proposal is now due Monday Apr 13 15:00 IST, not Friday Apr 10."
+      },
+      {
+        "timestamp": "2026-04-09 08:35:00+00:00",
+        "source": "calendar",
+        "content": "Calendar update: UIE proposal review with Nina moved from Apr 10 16:00 to Apr 13 14:30 IST. Location: Northstar Meet."
+      },
+      {
+        "timestamp": "2026-04-09 10:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to send the school payment receipt before I forget again."
+      },
+      {
+        "timestamp": "2026-04-09 13:43:00+00:00",
+        "source": "gmail",
+        "content": "Ops Calendar: Updated invite attached for vendor renewal."
+      },
+      {
+        "timestamp": "2026-04-09 14:46:00+00:00",
+        "source": "gmail",
+        "content": "Promo: webinar replay expires tomorrow."
+      },
+      {
+        "timestamp": "2026-04-09 15:10:00+00:00",
+        "source": "slack",
+        "content": "#infra Dev: Retry-budget decision needs to be written up before we claim sub-2s retrieval in the proposal."
+      },
+      {
+        "timestamp": "2026-04-10 03:20:00+00:00",
+        "source": "slack",
+        "content": "#random Dev: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-10 04:10:00+00:00",
+        "source": "gmail",
+        "content": "Priya: Friendly nudge on the Southridge redlines you said you would send this week."
+      },
+      {
+        "timestamp": "2026-04-10 05:25:00+00:00",
+        "source": "gmail",
+        "content": "Nina: One correction: call it Unified Intelligence Engine in the external proposal. UIE is fine internally."
+      },
+      {
+        "timestamp": "2026-04-10 06:30:00+00:00",
+        "source": "gmail",
+        "content": "Cedric: Do not use the old $42k procurement estimate. Updated UIE licensing estimate is $48.5k for year one."
+      },
+      {
+        "timestamp": "2026-04-10 08:00:00+00:00",
+        "source": "gmail",
+        "content": "Anika: My admin export concern comes from the Finley account incident, the one Dev helped contain."
+      },
+      {
+        "timestamp": "2026-04-10 09:40:00+00:00",
+        "source": "slack",
+        "content": "#infra Dev: Ingest migration review moved to Monday 11:00 IST because Arun is out Tuesday."
+      },
+      {
+        "timestamp": "2026-04-10 11:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: If Cedric hasn't sent final procurement numbers by Thursday noon, nudge him again."
+      },
+      {
+        "timestamp": "2026-04-10 13:30:00+00:00",
+        "source": "whatsapp",
+        "content": "Sonal: If anyone sees a blue notebook, it is mine. Or maybe not mine."
+      },
+      {
+        "timestamp": "2026-04-10 15:00:00+00:00",
+        "source": "slack",
+        "content": "#random Aarav: Default me to vegetarian lunch. Paneer is fine, mushroom is not."
+      },
+      {
+        "timestamp": "2026-04-10 15:31:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: essay about meeting notes."
+      },
+      {
+        "timestamp": "2026-04-10 17:28:00+00:00",
+        "source": "sms",
+        "content": "Your ride receipt is ready."
+      },
+      {
+        "timestamp": "2026-04-10 17:49:00+00:00",
+        "source": "slack",
+        "content": "#uieng Dev: Aarav, can you send the sanitized diagram before the next sync?"
+      },
+      {
+        "timestamp": "2026-04-11 04:15:00+00:00",
+        "source": "slack",
+        "content": "#legal Priya: Southridge clause 8 is approved now. The SOW is no longer blocked on legal."
+      },
+      {
+        "timestamp": "2026-04-11 05:35:00+00:00",
+        "source": "notion",
+        "content": "Add failure modes to the UIE proposal before Nina review."
+      },
+      {
+        "timestamp": "2026-04-11 07:15:00+00:00",
+        "source": "gmail",
+        "content": "Northstar ELT Assistant: Nina will discuss UIE risk at Apr 13 15:30 IST ELT prep if she receives the appendix first."
+      },
+      {
+        "timestamp": "2026-04-11 08:00:00+00:00",
+        "source": "gmail",
+        "content": "Northstar ELT Assistant: Please send Nina the UIE appendix at least one hour before ELT prep."
+      },
+      {
+        "timestamp": "2026-04-11 09:25:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Ravi will answer faster if the ask comes from Nina's thread, not a fresh DM."
+      },
+      {
+        "timestamp": "2026-04-11 11:45:00+00:00",
+        "source": "slack",
+        "content": "#product Maya: Need the empty-state copy choices by Tuesday morning or I will pick the safest default."
+      },
+      {
+        "timestamp": "2026-04-11 13:30:00+00:00",
+        "source": "calendar",
+        "content": "Calendar cancellation: Apr 12 UIE work block removed. Conflict with apartment maintenance visit."
+      },
+      {
+        "timestamp": "2026-04-11 14:36:00+00:00",
+        "source": "gmail",
+        "content": "Workspace digest: no action requested."
+      },
+      {
+        "timestamp": "2026-04-11 15:10:00+00:00",
+        "source": "slack",
+        "content": "#random Cedric: Monsoon clouds look cinematic from the east conference room."
+      },
+      {
+        "timestamp": "2026-04-11 17:13:00+00:00",
+        "source": "slack",
+        "content": "#random Sonal: Lunch is late today."
+      },
+      {
+        "timestamp": "2026-04-11 17:24:00+00:00",
+        "source": "notion",
+        "content": "Aarav does not want duplicate pings across Slack and WhatsApp."
+      },
+      {
+        "timestamp": "2026-04-11 19:27:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-12 04:20:00+00:00",
+        "source": "gmail",
+        "content": "Ravi: Data room access is waiting on external-safe diagrams, not on procurement anymore."
+      },
+      {
+        "timestamp": "2026-04-12 05:15:00+00:00",
+        "source": "gmail",
+        "content": "Southridge procurement: Please send final SOW redlines before Apr 14 negotiation."
+      },
+      {
+        "timestamp": "2026-04-12 06:30:00+00:00",
+        "source": "slack",
+        "content": "#demo Anika: Please follow up after the admin export demo with screenshots and role-permission notes."
+      },
+      {
+        "timestamp": "2026-04-12 07:20:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Staging incident prevention section now has draft bullets; Aarav only needs to review and close."
+      },
+      {
+        "timestamp": "2026-04-12 08:50:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Upload reimbursement receipts from the Northstar trip before finance closes the April batch."
+      },
+      {
+        "timestamp": "2026-04-12 10:00:00+00:00",
+        "source": "whatsapp",
+        "content": "Mom: Karan said you are juggling too much this week. He can do pharmacy pickup, not school pickup."
+      },
+      {
+        "timestamp": "2026-04-12 11:30:00+00:00",
+        "source": "notion",
+        "content": "After UIE proposal delivery, create an internal FAQ from the objections Nina raises."
+      },
+      {
+        "timestamp": "2026-04-12 11:46:00+00:00",
+        "source": "slack",
+        "content": "#team Priya: Can we move standup by 30 minutes? Calendar is messy today."
+      },
+      {
+        "timestamp": "2026-04-12 13:45:00+00:00",
+        "source": "gmail",
+        "content": "Receipt from City Beans for INR 310."
+      },
+      {
+        "timestamp": "2026-04-12 15:00:00+00:00",
+        "source": "gmail",
+        "content": "Aarav to Rhea: For junior interviews, I want a debugging exercise before any system design talk."
+      },
+      {
+        "timestamp": "2026-04-13 00:09:00+00:00",
+        "source": "slack",
+        "content": "#random Nina: Which room has the least aggressive air conditioning?"
+      }
+    ],
+    "reasoning": {
+      "events_used": "Key events from Apr 1 to Apr 13 mentioning UIE proposal deadlines, Nina's preferences, calendar events for UIE review on Apr 13, Southridge SOW negotiation on Apr 14, apartment maintenance payment due Apr 14, finance receipt upload before April batch close, staging incident postmortem due Apr 13, interview rubric and calibration deadlines, and various reminders about school uploads and payment receipts.",
+      "why_matters": "These events directly specify deadlines, deliverables, and meetings that define your commitments. The UIE proposal deadline was updated to Apr 13 15:00 IST, making it the most urgent. Other tasks have explicit due dates or are flagged as slipping, indicating risk of missing them. Understanding these helps prioritize immediate actions.",
+      "ignored_info": "Social and casual messages (e.g., sandwich offers, coffee machine noises), non-urgent personal preferences (e.g., no cilantro lunch), and unrelated calendar events (e.g., parent-teacher calls) were excluded to maintain focus on professional and critical commitments.",
+      "resolution_logic": "Chronological order was used to identify the latest deadlines and updates, such as the UIE proposal deadline moving from Apr 10 to Apr 13. Overdue tasks were identified by comparing current scenario time (Apr 13) with due dates. Conflicting or repeated reminders were consolidated to the latest state.",
+      "uncertainty": "Exact closing date for the finance April batch is not specified, so urgency of receipt upload is estimated. The timing of the next sync for sanitized diagram delivery is not given, so its urgency is inferred. Some tasks like school upload and payment receipt lack explicit deadlines, so their risk status is estimated based on phrasing indicating slipping or risk."
+    }
+  },
+  {
+    "query": "What have I been procrastinating on?",
+    "answer": "You have been procrastinating on sending the Southridge SOW redlines. Despite multiple reminders and nudges from Priya and others since April 3, the redlines have not yet been sent, and the final redlines are needed before the April 14 negotiation. This task remains overdue as of April 13, 2026.",
+    "selected_context": [
+      {
+        "timestamp": "2026-04-01 04:45:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I promised Nina the UIE proposal v3 by Friday Apr 10 15:00 IST; it needs migration timeline, rollout risks, and a rollback plan."
+      },
+      {
+        "timestamp": "2026-04-01 05:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Keep Monday mornings clear for deep work; Slack after 11 unless Nina or production is on fire."
+      },
+      {
+        "timestamp": "2026-04-01 06:05:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Anyone want the extra sandwich in the pantry fridge?"
+      },
+      {
+        "timestamp": "2026-04-01 07:10:00+00:00",
+        "source": "whatsapp",
+        "content": "Ravi knows Nina's review style better than anyone; he was her ops lead before joining our side of the UIE work."
+      },
+      {
+        "timestamp": "2026-04-01 08:33:00+00:00",
+        "source": "slack",
+        "content": "#random Anika: Which room has the least aggressive air conditioning?"
+      },
+      {
+        "timestamp": "2026-04-01 08:35:00+00:00",
+        "source": "gmail",
+        "content": "Nina <nina@northstar.example>: Can you send the UIE proposal before Monday ELT? I need the risk section, not a teaser deck."
+      },
+      {
+        "timestamp": "2026-04-01 10:30:00+00:00",
+        "source": "gmail",
+        "content": "Newsletter: five links about AI agents, three of which are probably the same article."
+      },
+      {
+        "timestamp": "2026-04-01 12:00:00+00:00",
+        "source": "slack",
+        "content": "#uieng Aarav: I prefer one-page decision memos over decks for UIE. Put the recommendation first, tradeoffs second."
+      },
+      {
+        "timestamp": "2026-04-01 14:30:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Aarav, I still need your feedback on onboarding empty states before I cut the prototype Wednesday."
+      },
+      {
+        "timestamp": "2026-04-01 16:45:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: The elevator skipped 7 twice. I am choosing not to take it personally."
+      },
+      {
+        "timestamp": "2026-04-01 23:18:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For status updates, lead with customer impact."
+      },
+      {
+        "timestamp": "2026-04-02 01:47:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Lunch is late today."
+      },
+      {
+        "timestamp": "2026-04-02 03:39:00+00:00",
+        "source": "gmail",
+        "content": "Anika: Friendly nudge on the export screenshots."
+      },
+      {
+        "timestamp": "2026-04-02 03:50:00+00:00",
+        "source": "calendar",
+        "content": "Focus block Apr 11 18:00 IST for UIE risk table."
+      },
+      {
+        "timestamp": "2026-04-02 05:18:00+00:00",
+        "source": "slack",
+        "content": "#random Jules: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-02 06:08:00+00:00",
+        "source": "notion",
+        "content": "Collect final owner names for launch checklist."
+      },
+      {
+        "timestamp": "2026-04-02 07:15:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: No cilantro in lunch orders, please. It ruins the whole afternoon for me."
+      },
+      {
+        "timestamp": "2026-04-02 09:00:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: I can sanity-check the onboarding flow; I led the old Capsule onboarding team before consulting here."
+      },
+      {
+        "timestamp": "2026-04-02 13:25:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: essay about why meeting notes should have fewer adjectives."
+      },
+      {
+        "timestamp": "2026-04-02 15:05:00+00:00",
+        "source": "calendar",
+        "content": "Engineering leadership standup Apr 13 09:30 IST. Agenda includes ingest latency and UIE rollout date."
+      },
+      {
+        "timestamp": "2026-04-03 02:09:00+00:00",
+        "source": "gmail",
+        "content": "Anika: Friendly nudge on the redlines."
+      },
+      {
+        "timestamp": "2026-04-03 04:30:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Draft reply to Southridge SOW. We promised redlines Friday and I still need Priya's clause 8 note."
+      },
+      {
+        "timestamp": "2026-04-03 05:45:00+00:00",
+        "source": "notion",
+        "content": "Aarav writes best before calls; avoid scheduling proposal drafting blocks after 16:00."
+      },
+      {
+        "timestamp": "2026-04-03 14:10:00+00:00",
+        "source": "slack",
+        "content": "#music Dev: Today's focus playlist is mostly piano and suspiciously loud drums."
+      },
+      {
+        "timestamp": "2026-04-03 18:34:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-03 21:05:00+00:00",
+        "source": "slack",
+        "content": "#random Jules: Thanks, resolved."
+      },
+      {
+        "timestamp": "2026-04-04 01:03:00+00:00",
+        "source": "gmail",
+        "content": "Ops Calendar: Updated invite attached for demo prep."
+      },
+      {
+        "timestamp": "2026-04-04 05:15:00+00:00",
+        "source": "calendar",
+        "content": "Parent-teacher call for Pari Apr 15 17:30 IST. Join from phone if still commuting."
+      },
+      {
+        "timestamp": "2026-04-04 06:22:00+00:00",
+        "source": "notion",
+        "content": "Aarav prefers agenda-first meetings."
+      },
+      {
+        "timestamp": "2026-04-04 06:30:00+00:00",
+        "source": "gmail",
+        "content": "Aarav to Nina: I will keep UIE crisp; you said you prefer a recommendation plus the two strongest risks."
+      },
+      {
+        "timestamp": "2026-04-04 09:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Priya: The chai place downstairs has cardamom back."
+      },
+      {
+        "timestamp": "2026-04-04 13:35:00+00:00",
+        "source": "gmail",
+        "content": "Nina: Please loop Ravi on external-safe diagrams. He knows which Northstar reviewers are allergic to architecture sprawl."
+      },
+      {
+        "timestamp": "2026-04-04 16:05:00+00:00",
+        "source": "gmail",
+        "content": "Workspace digest: 12 documents were updated this week. No action requested."
+      },
+      {
+        "timestamp": "2026-04-05 05:25:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I hate back-to-back calls without ten minutes to reset. Please keep buffers when possible."
+      },
+      {
+        "timestamp": "2026-04-05 07:00:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: Interview calibration moved to Apr 15 13:00 IST; I need the rubric before invites go out."
+      },
+      {
+        "timestamp": "2026-04-05 10:15:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I owe Mom the cardiology report summary before her Tuesday appointment."
+      },
+      {
+        "timestamp": "2026-04-05 11:51:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Please avoid late-night calls unless there is a real deadline."
+      },
+      {
+        "timestamp": "2026-04-05 12:05:00+00:00",
+        "source": "slack",
+        "content": "#finance Rhea: Priya and I calibrated senior interview evidence last quarter; use the same bar for staff-level candidates."
+      },
+      {
+        "timestamp": "2026-04-05 15:50:00+00:00",
+        "source": "notion",
+        "content": "Random note: try the new dosa place near Gate 3 when there is no lunch rush."
+      },
+      {
+        "timestamp": "2026-04-05 16:53:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For customer notes, lead with decision needed."
+      },
+      {
+        "timestamp": "2026-04-05 19:10:00+00:00",
+        "source": "gmail",
+        "content": "Newsletter: async work links for the week."
+      },
+      {
+        "timestamp": "2026-04-06 05:40:00+00:00",
+        "source": "calendar",
+        "content": "Mom cardiology appointment Apr 14 09:00 IST; send report summary tonight."
+      },
+      {
+        "timestamp": "2026-04-06 07:30:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For candidate debriefs, I prefer specific evidence over vibes. Quote the work sample."
+      },
+      {
+        "timestamp": "2026-04-06 09:05:00+00:00",
+        "source": "gmail",
+        "content": "Promo: last day for the productivity webinar replay and certificate download."
+      },
+      {
+        "timestamp": "2026-04-06 16:40:00+00:00",
+        "source": "slack",
+        "content": "#random Jules: Found a typo in the cafeteria sign and now I cannot unsee it."
+      },
+      {
+        "timestamp": "2026-04-06 20:00:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 15:00 IST."
+      },
+      {
+        "timestamp": "2026-04-07 05:10:00+00:00",
+        "source": "calendar",
+        "content": "Apartment maintenance visit Apr 12 11:00 IST. Someone needs to be home."
+      },
+      {
+        "timestamp": "2026-04-07 05:38:00+00:00",
+        "source": "slack",
+        "content": "#random Dev: Thanks, resolved."
+      },
+      {
+        "timestamp": "2026-04-07 06:50:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Friday evenings are family time unless a customer deadline is truly immovable."
+      },
+      {
+        "timestamp": "2026-04-07 07:54:00+00:00",
+        "source": "calendar",
+        "content": "Working session scheduled for Apr 13 12:30 IST."
+      },
+      {
+        "timestamp": "2026-04-07 10:35:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Pari calls Cedric 'the spreadsheet uncle' because he fixed her science fair chart last year."
+      },
+      {
+        "timestamp": "2026-04-07 11:59:00+00:00",
+        "source": "gmail",
+        "content": "Northstar Assistant: Updated invite attached for calibration."
+      },
+      {
+        "timestamp": "2026-04-07 12:00:00+00:00",
+        "source": "whatsapp",
+        "content": "Anika: Found the missing HDMI cable. It was in the snack drawer somehow."
+      },
+      {
+        "timestamp": "2026-04-07 23:51:00+00:00",
+        "source": "sms",
+        "content": "Package delivered to front desk."
+      },
+      {
+        "timestamp": "2026-04-08 01:04:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to handle school upload before it slips again."
+      },
+      {
+        "timestamp": "2026-04-08 05:35:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Design critique is Tue Apr 14 11:30 IST. Please bring the empty-state storyboard, not just screenshots."
+      },
+      {
+        "timestamp": "2026-04-08 07:10:00+00:00",
+        "source": "notion",
+        "content": "Nina dislikes architecture-heavy docs; she reads risk, rollout plan, and decision owner first."
+      },
+      {
+        "timestamp": "2026-04-08 11:10:00+00:00",
+        "source": "gmail",
+        "content": "Receipt attached for your recent purchase."
+      },
+      {
+        "timestamp": "2026-04-08 13:34:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: a long note-taking app comparison."
+      },
+      {
+        "timestamp": "2026-04-08 14:45:00+00:00",
+        "source": "gmail",
+        "content": "Webinar reminder: join us for a panel on distributed teams and asynchronous rituals."
+      },
+      {
+        "timestamp": "2026-04-08 23:22:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: calendar color theory."
+      },
+      {
+        "timestamp": "2026-04-09 05:30:00+00:00",
+        "source": "calendar",
+        "content": "Weekly hiring sync Apr 14 10:00 IST; candidate packets due before the meeting."
+      },
+      {
+        "timestamp": "2026-04-09 06:40:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I like reminders with a concrete next action, not just 'work on proposal'."
+      },
+      {
+        "timestamp": "2026-04-09 07:55:00+00:00",
+        "source": "slack",
+        "content": "#uieng Aarav: Ignore my earlier deadline note. UIE proposal is now due Monday Apr 13 15:00 IST, not Friday Apr 10."
+      },
+      {
+        "timestamp": "2026-04-09 08:35:00+00:00",
+        "source": "calendar",
+        "content": "Calendar update: UIE proposal review with Nina moved from Apr 10 16:00 to Apr 13 14:30 IST. Location: Northstar Meet."
+      },
+      {
+        "timestamp": "2026-04-09 10:56:00+00:00",
+        "source": "whatsapp",
+        "content": "Maya: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-09 13:43:00+00:00",
+        "source": "gmail",
+        "content": "Ops Calendar: Updated invite attached for vendor renewal."
+      },
+      {
+        "timestamp": "2026-04-09 14:46:00+00:00",
+        "source": "gmail",
+        "content": "Promo: webinar replay expires tomorrow."
+      },
+      {
+        "timestamp": "2026-04-09 15:10:00+00:00",
+        "source": "whatsapp",
+        "content": "Priya: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-09 15:10:00+00:00",
+        "source": "slack",
+        "content": "#infra Dev: Retry-budget decision needs to be written up before we claim sub-2s retrieval in the proposal."
+      },
+      {
+        "timestamp": "2026-04-09 22:03:00+00:00",
+        "source": "sms",
+        "content": "Your ride receipt is ready."
+      },
+      {
+        "timestamp": "2026-04-10 03:20:00+00:00",
+        "source": "slack",
+        "content": "#random Dev: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-10 04:04:00+00:00",
+        "source": "whatsapp",
+        "content": "Sonal: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-10 04:10:00+00:00",
+        "source": "gmail",
+        "content": "Priya: Friendly nudge on the Southridge redlines you said you would send this week."
+      },
+      {
+        "timestamp": "2026-04-10 08:00:00+00:00",
+        "source": "gmail",
+        "content": "Anika: My admin export concern comes from the Finley account incident, the one Dev helped contain."
+      },
+      {
+        "timestamp": "2026-04-10 11:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: If Cedric hasn't sent final procurement numbers by Thursday noon, nudge him again."
+      },
+      {
+        "timestamp": "2026-04-10 13:30:00+00:00",
+        "source": "whatsapp",
+        "content": "Sonal: If anyone sees a blue notebook, it is mine. Or maybe not mine."
+      },
+      {
+        "timestamp": "2026-04-10 15:00:00+00:00",
+        "source": "slack",
+        "content": "#random Aarav: Default me to vegetarian lunch. Paneer is fine, mushroom is not."
+      },
+      {
+        "timestamp": "2026-04-10 15:31:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: essay about meeting notes."
+      },
+      {
+        "timestamp": "2026-04-11 00:04:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 12:30 IST."
+      },
+      {
+        "timestamp": "2026-04-11 05:35:00+00:00",
+        "source": "notion",
+        "content": "Add failure modes to the UIE proposal before Nina review."
+      },
+      {
+        "timestamp": "2026-04-11 07:15:00+00:00",
+        "source": "gmail",
+        "content": "Northstar ELT Assistant: Nina will discuss UIE risk at Apr 13 15:30 IST ELT prep if she receives the appendix first."
+      },
+      {
+        "timestamp": "2026-04-11 08:00:00+00:00",
+        "source": "gmail",
+        "content": "Northstar ELT Assistant: Please send Nina the UIE appendix at least one hour before ELT prep."
+      },
+      {
+        "timestamp": "2026-04-11 09:25:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Ravi will answer faster if the ask comes from Nina's thread, not a fresh DM."
+      },
+      {
+        "timestamp": "2026-04-11 11:45:00+00:00",
+        "source": "slack",
+        "content": "#product Maya: Need the empty-state copy choices by Tuesday morning or I will pick the safest default."
+      },
+      {
+        "timestamp": "2026-04-11 13:30:00+00:00",
+        "source": "calendar",
+        "content": "Calendar cancellation: Apr 12 UIE work block removed. Conflict with apartment maintenance visit."
+      },
+      {
+        "timestamp": "2026-04-11 14:36:00+00:00",
+        "source": "gmail",
+        "content": "Workspace digest: no action requested."
+      },
+      {
+        "timestamp": "2026-04-11 15:10:00+00:00",
+        "source": "slack",
+        "content": "#random Cedric: Monsoon clouds look cinematic from the east conference room."
+      },
+      {
+        "timestamp": "2026-04-11 17:13:00+00:00",
+        "source": "slack",
+        "content": "#random Sonal: Lunch is late today."
+      },
+      {
+        "timestamp": "2026-04-11 17:24:00+00:00",
+        "source": "notion",
+        "content": "Aarav does not want duplicate pings across Slack and WhatsApp."
+      },
+      {
+        "timestamp": "2026-04-11 19:27:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-12 04:20:00+00:00",
+        "source": "gmail",
+        "content": "Ravi: Data room access is waiting on external-safe diagrams, not on procurement anymore."
+      },
+      {
+        "timestamp": "2026-04-12 05:15:00+00:00",
+        "source": "gmail",
+        "content": "Southridge procurement: Please send final SOW redlines before Apr 14 negotiation."
+      },
+      {
+        "timestamp": "2026-04-12 06:30:00+00:00",
+        "source": "slack",
+        "content": "#demo Anika: Please follow up after the admin export demo with screenshots and role-permission notes."
+      },
+      {
+        "timestamp": "2026-04-12 07:20:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Staging incident prevention section now has draft bullets; Aarav only needs to review and close."
+      },
+      {
+        "timestamp": "2026-04-12 08:50:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Upload reimbursement receipts from the Northstar trip before finance closes the April batch."
+      },
+      {
+        "timestamp": "2026-04-12 10:00:00+00:00",
+        "source": "whatsapp",
+        "content": "Mom: Karan said you are juggling too much this week. He can do pharmacy pickup, not school pickup."
+      },
+      {
+        "timestamp": "2026-04-12 11:30:00+00:00",
+        "source": "notion",
+        "content": "After UIE proposal delivery, create an internal FAQ from the objections Nina raises."
+      },
+      {
+        "timestamp": "2026-04-12 11:46:00+00:00",
+        "source": "slack",
+        "content": "#team Priya: Can we move standup by 30 minutes? Calendar is messy today."
+      },
+      {
+        "timestamp": "2026-04-12 13:45:00+00:00",
+        "source": "gmail",
+        "content": "Receipt from City Beans for INR 310."
+      },
+      {
+        "timestamp": "2026-04-12 15:00:00+00:00",
+        "source": "gmail",
+        "content": "Aarav to Rhea: For junior interviews, I want a debugging exercise before any system design talk."
+      },
+      {
+        "timestamp": "2026-04-13 00:09:00+00:00",
+        "source": "slack",
+        "content": "#random Nina: Which room has the least aggressive air conditioning?"
+      }
+    ],
+    "reasoning": {
+      "events_used": "Messages from April 3 (Aarav mentioning needing Priya's clause 8 note for Southridge SOW redlines), April 10 (Priya's friendly nudge on Southridge redlines), and April 12 (Southridge procurement request to send final SOW redlines before April 14 negotiation).",
+      "why_matters": "These events directly reference the Southridge SOW redlines task, showing repeated reminders and the approaching negotiation deadline, indicating procrastination on this deliverable.",
+      "ignored_info": "Social and unrelated messages such as casual chats, lunch orders, coffee machine issues, and other project tasks unrelated to Southridge SOW redlines were ignored to maintain focus on the specific procrastination query.",
+      "resolution_logic": "Chronological order was used to identify the latest status and deadlines, confirming the redlines are still pending as of April 12 and needed before April 14, making the task overdue by April 13.",
+      "uncertainty": "No explicit confirmation of redlines being sent was found in the context, so it is assumed the task remains incomplete. There is no direct statement of completion or delivery."
+    }
+  },
+  {
+    "query": "Summarize everything related to the UIE proposal.",
+    "answer": "The UIE (Unified Intelligence Engine) proposal v3 is due Monday, April 13, 2026, at 15:00 IST, delayed from the original Friday, April 10 deadline. The proposal must include a migration timeline, rollout risks, a rollback plan, and a risk section with the two strongest risks highlighted, as per Nina's preferences. Aarav prefers a one-page decision memo format with the recommendation first and tradeoffs second, avoiding architecture-heavy documents. The external proposal should use the full name \"Unified Intelligence Engine\" instead of the acronym UIE. Procurement estimates were updated to $48.5k for year one, replacing the old $42k figure. Diagrams included must be sanitized and confirmed as external-safe, with Ravi involved in approvals. Failure modes and prevention sections are to be added before Nina's review. The appendix must be sent at least one hour before the ELT prep meeting on April 13 at 14:30 IST, where Nina will discuss UIE risk. After delivery, an internal FAQ should be created from Nina's objections. Focus blocks for UIE work and risk table are scheduled on April 11 and April 14. The proposal review meeting with Nina is on April 13 at 14:30 IST at Northstar Meet. Aarav is advised to nudge Cedric if final procurement numbers are not received by Thursday noon (April 9). Status: DUE TODAY (April 13, 2026).",
+    "selected_context": [
+      {
+        "timestamp": "2026-04-01 04:45:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I promised Nina the UIE proposal v3 by Friday Apr 10 15:00 IST; it needs migration timeline, rollout risks, and a rollback plan."
+      },
+      {
+        "timestamp": "2026-04-01 05:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Keep Monday mornings clear for deep work; Slack after 11 unless Nina or production is on fire."
+      },
+      {
+        "timestamp": "2026-04-01 06:05:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Anyone want the extra sandwich in the pantry fridge?"
+      },
+      {
+        "timestamp": "2026-04-01 07:10:00+00:00",
+        "source": "whatsapp",
+        "content": "Ravi knows Nina's review style better than anyone; he was her ops lead before joining our side of the UIE work."
+      },
+      {
+        "timestamp": "2026-04-01 08:35:00+00:00",
+        "source": "gmail",
+        "content": "Nina <nina@northstar.example>: Can you send the UIE proposal before Monday ELT? I need the risk section, not a teaser deck."
+      },
+      {
+        "timestamp": "2026-04-01 10:30:00+00:00",
+        "source": "gmail",
+        "content": "Newsletter: five links about AI agents, three of which are probably the same article."
+      },
+      {
+        "timestamp": "2026-04-01 12:00:00+00:00",
+        "source": "slack",
+        "content": "#uieng Aarav: I prefer one-page decision memos over decks for UIE. Put the recommendation first, tradeoffs second."
+      },
+      {
+        "timestamp": "2026-04-01 14:30:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Aarav, I still need your feedback on onboarding empty states before I cut the prototype Wednesday."
+      },
+      {
+        "timestamp": "2026-04-01 15:27:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For incident reviews, lead with specific evidence."
+      },
+      {
+        "timestamp": "2026-04-01 23:18:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For status updates, lead with customer impact."
+      },
+      {
+        "timestamp": "2026-04-02 01:47:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Lunch is late today."
+      },
+      {
+        "timestamp": "2026-04-02 03:39:00+00:00",
+        "source": "gmail",
+        "content": "Anika: Friendly nudge on the export screenshots."
+      },
+      {
+        "timestamp": "2026-04-02 03:50:00+00:00",
+        "source": "calendar",
+        "content": "Focus block Apr 11 18:00 IST for UIE risk table."
+      },
+      {
+        "timestamp": "2026-04-02 04:15:00+00:00",
+        "source": "notion",
+        "content": "UIE appendix still missing data retention answer, SOC2 wording, and procurement estimate."
+      },
+      {
+        "timestamp": "2026-04-02 05:18:00+00:00",
+        "source": "slack",
+        "content": "#random Jules: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-02 07:15:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: No cilantro in lunch orders, please. It ruins the whole afternoon for me."
+      },
+      {
+        "timestamp": "2026-04-02 09:00:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: I can sanity-check the onboarding flow; I led the old Capsule onboarding team before consulting here."
+      },
+      {
+        "timestamp": "2026-04-02 11:05:00+00:00",
+        "source": "gmail",
+        "content": "Cedric <cedric@northstar.example>: Procurement numbers for UIE are due Thursday; tell me if you need license assumptions."
+      },
+      {
+        "timestamp": "2026-04-02 13:25:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: essay about why meeting notes should have fewer adjectives."
+      },
+      {
+        "timestamp": "2026-04-02 15:05:00+00:00",
+        "source": "calendar",
+        "content": "Engineering leadership standup Apr 13 09:30 IST. Agenda includes ingest latency and UIE rollout date."
+      },
+      {
+        "timestamp": "2026-04-03 02:09:00+00:00",
+        "source": "gmail",
+        "content": "Anika: Friendly nudge on the redlines."
+      },
+      {
+        "timestamp": "2026-04-03 04:30:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Draft reply to Southridge SOW. We promised redlines Friday and I still need Priya's clause 8 note."
+      },
+      {
+        "timestamp": "2026-04-03 05:45:00+00:00",
+        "source": "notion",
+        "content": "Aarav writes best before calls; avoid scheduling proposal drafting blocks after 16:00."
+      },
+      {
+        "timestamp": "2026-04-03 07:30:00+00:00",
+        "source": "gmail",
+        "content": "Receipt from City Beans for INR 260."
+      },
+      {
+        "timestamp": "2026-04-03 10:00:00+00:00",
+        "source": "calendar",
+        "content": "Southridge SOW negotiation Apr 14 16:00 IST with Priya and legal."
+      },
+      {
+        "timestamp": "2026-04-03 14:10:00+00:00",
+        "source": "slack",
+        "content": "#music Dev: Today's focus playlist is mostly piano and suspiciously loud drums."
+      },
+      {
+        "timestamp": "2026-04-03 18:34:00+00:00",
+        "source": "slack",
+        "content": "#random Maya: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-04 01:03:00+00:00",
+        "source": "gmail",
+        "content": "Ops Calendar: Updated invite attached for demo prep."
+      },
+      {
+        "timestamp": "2026-04-04 03:55:00+00:00",
+        "source": "whatsapp",
+        "content": "Pari's school bus-change form is due Apr 16; Karan has the immunization scan."
+      },
+      {
+        "timestamp": "2026-04-04 05:15:00+00:00",
+        "source": "calendar",
+        "content": "Parent-teacher call for Pari Apr 15 17:30 IST. Join from phone if still commuting."
+      },
+      {
+        "timestamp": "2026-04-04 06:22:00+00:00",
+        "source": "notion",
+        "content": "Aarav prefers agenda-first meetings."
+      },
+      {
+        "timestamp": "2026-04-04 06:30:00+00:00",
+        "source": "gmail",
+        "content": "Aarav to Nina: I will keep UIE crisp; you said you prefer a recommendation plus the two strongest risks."
+      },
+      {
+        "timestamp": "2026-04-04 13:35:00+00:00",
+        "source": "gmail",
+        "content": "Nina: Please loop Ravi on external-safe diagrams. He knows which Northstar reviewers are allergic to architecture sprawl."
+      },
+      {
+        "timestamp": "2026-04-04 16:05:00+00:00",
+        "source": "gmail",
+        "content": "Workspace digest: 12 documents were updated this week. No action requested."
+      },
+      {
+        "timestamp": "2026-04-05 04:05:00+00:00",
+        "source": "gmail",
+        "content": "Ravi <ravi@northstar.example>: I can approve data-room access once Aarav confirms which UIE diagrams are external-safe."
+      },
+      {
+        "timestamp": "2026-04-05 07:00:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: Interview calibration moved to Apr 15 13:00 IST; I need the rubric before invites go out."
+      },
+      {
+        "timestamp": "2026-04-05 08:09:00+00:00",
+        "source": "notion",
+        "content": "Confirm which UIE diagrams are external-safe."
+      },
+      {
+        "timestamp": "2026-04-05 10:15:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I owe Mom the cardiology report summary before her Tuesday appointment."
+      },
+      {
+        "timestamp": "2026-04-05 11:51:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Please avoid late-night calls unless there is a real deadline."
+      },
+      {
+        "timestamp": "2026-04-05 12:03:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to handle insurance renewal before it slips again."
+      },
+      {
+        "timestamp": "2026-04-05 12:05:00+00:00",
+        "source": "slack",
+        "content": "#finance Rhea: Priya and I calibrated senior interview evidence last quarter; use the same bar for staff-level candidates."
+      },
+      {
+        "timestamp": "2026-04-05 15:50:00+00:00",
+        "source": "notion",
+        "content": "Random note: try the new dosa place near Gate 3 when there is no lunch rush."
+      },
+      {
+        "timestamp": "2026-04-05 16:53:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For customer notes, lead with decision needed."
+      },
+      {
+        "timestamp": "2026-04-05 19:10:00+00:00",
+        "source": "gmail",
+        "content": "Newsletter: async work links for the week."
+      },
+      {
+        "timestamp": "2026-04-06 04:20:00+00:00",
+        "source": "slack",
+        "content": "#growth Sonal: Can you send the Q2 launch checklist by EOD? I need owners, not just phases."
+      },
+      {
+        "timestamp": "2026-04-06 05:40:00+00:00",
+        "source": "calendar",
+        "content": "Mom cardiology appointment Apr 14 09:00 IST; send report summary tonight."
+      },
+      {
+        "timestamp": "2026-04-06 07:30:00+00:00",
+        "source": "slack",
+        "content": "#team Aarav: For candidate debriefs, I prefer specific evidence over vibes. Quote the work sample."
+      },
+      {
+        "timestamp": "2026-04-06 09:05:00+00:00",
+        "source": "gmail",
+        "content": "Promo: last day for the productivity webinar replay and certificate download."
+      },
+      {
+        "timestamp": "2026-04-06 11:45:00+00:00",
+        "source": "gmail",
+        "content": "Legal Desk: Contract renewal for VectorDB Pro requires owner confirmation by Apr 17."
+      },
+      {
+        "timestamp": "2026-04-06 20:00:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 15:00 IST."
+      },
+      {
+        "timestamp": "2026-04-07 03:45:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Pay the apartment maintenance before Apr 14 or the late fee starts."
+      },
+      {
+        "timestamp": "2026-04-07 05:10:00+00:00",
+        "source": "calendar",
+        "content": "Apartment maintenance visit Apr 12 11:00 IST. Someone needs to be home."
+      },
+      {
+        "timestamp": "2026-04-07 05:38:00+00:00",
+        "source": "slack",
+        "content": "#random Dev: Thanks, resolved."
+      },
+      {
+        "timestamp": "2026-04-07 06:50:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Friday evenings are family time unless a customer deadline is truly immovable."
+      },
+      {
+        "timestamp": "2026-04-07 07:54:00+00:00",
+        "source": "calendar",
+        "content": "Working session scheduled for Apr 13 12:30 IST."
+      },
+      {
+        "timestamp": "2026-04-07 08:25:00+00:00",
+        "source": "gmail",
+        "content": "Rhea: I need the senior/junior scoring split by Apr 12 so recruiting can schedule interviews next week."
+      },
+      {
+        "timestamp": "2026-04-07 10:35:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Pari calls Cedric 'the spreadsheet uncle' because he fixed her science fair chart last year."
+      },
+      {
+        "timestamp": "2026-04-07 11:59:00+00:00",
+        "source": "gmail",
+        "content": "Northstar Assistant: Updated invite attached for calibration."
+      },
+      {
+        "timestamp": "2026-04-07 15:20:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Please close the staging incident doc today. Postmortem is still blank under prevention."
+      },
+      {
+        "timestamp": "2026-04-08 01:04:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to handle school upload before it slips again."
+      },
+      {
+        "timestamp": "2026-04-08 05:35:00+00:00",
+        "source": "slack",
+        "content": "#uieng Maya: Design critique is Tue Apr 14 11:30 IST. Please bring the empty-state storyboard, not just screenshots."
+      },
+      {
+        "timestamp": "2026-04-08 07:10:00+00:00",
+        "source": "notion",
+        "content": "Nina dislikes architecture-heavy docs; she reads risk, rollout plan, and decision owner first."
+      },
+      {
+        "timestamp": "2026-04-08 08:55:00+00:00",
+        "source": "slack",
+        "content": "#team Dev: Aarav, can you add owner names to the launch checklist before standup?"
+      },
+      {
+        "timestamp": "2026-04-08 13:34:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: a long note-taking app comparison."
+      },
+      {
+        "timestamp": "2026-04-08 14:45:00+00:00",
+        "source": "gmail",
+        "content": "Webinar reminder: join us for a panel on distributed teams and asynchronous rituals."
+      },
+      {
+        "timestamp": "2026-04-08 23:22:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: calendar color theory."
+      },
+      {
+        "timestamp": "2026-04-09 03:55:00+00:00",
+        "source": "notion",
+        "content": "Hiring rubric draft needs explicit senior vs junior signals and a scoring table."
+      },
+      {
+        "timestamp": "2026-04-09 05:30:00+00:00",
+        "source": "calendar",
+        "content": "Weekly hiring sync Apr 14 10:00 IST; candidate packets due before the meeting."
+      },
+      {
+        "timestamp": "2026-04-09 06:40:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: I like reminders with a concrete next action, not just 'work on proposal'."
+      },
+      {
+        "timestamp": "2026-04-09 07:55:00+00:00",
+        "source": "slack",
+        "content": "#uieng Aarav: Ignore my earlier deadline note. UIE proposal is now due Monday Apr 13 15:00 IST, not Friday Apr 10."
+      },
+      {
+        "timestamp": "2026-04-09 08:35:00+00:00",
+        "source": "calendar",
+        "content": "Calendar update: UIE proposal review with Nina moved from Apr 10 16:00 to Apr 13 14:30 IST. Location: Northstar Meet."
+      },
+      {
+        "timestamp": "2026-04-09 10:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Need to send the school payment receipt before I forget again."
+      },
+      {
+        "timestamp": "2026-04-09 10:56:00+00:00",
+        "source": "whatsapp",
+        "content": "Maya: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-09 12:50:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: pricing page for a note-taking app Aarav probably does not need."
+      },
+      {
+        "timestamp": "2026-04-09 13:43:00+00:00",
+        "source": "gmail",
+        "content": "Ops Calendar: Updated invite attached for vendor renewal."
+      },
+      {
+        "timestamp": "2026-04-09 15:10:00+00:00",
+        "source": "slack",
+        "content": "#infra Dev: Retry-budget decision needs to be written up before we claim sub-2s retrieval in the proposal."
+      },
+      {
+        "timestamp": "2026-04-09 15:10:00+00:00",
+        "source": "whatsapp",
+        "content": "Priya: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-10 03:20:00+00:00",
+        "source": "slack",
+        "content": "#random Dev: Moving this casual chat out of the planning channel."
+      },
+      {
+        "timestamp": "2026-04-10 04:04:00+00:00",
+        "source": "whatsapp",
+        "content": "Sonal: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-10 05:25:00+00:00",
+        "source": "gmail",
+        "content": "Nina: One correction: call it Unified Intelligence Engine in the external proposal. UIE is fine internally."
+      },
+      {
+        "timestamp": "2026-04-10 06:30:00+00:00",
+        "source": "gmail",
+        "content": "Cedric: Do not use the old $42k procurement estimate. Updated UIE licensing estimate is $48.5k for year one."
+      },
+      {
+        "timestamp": "2026-04-10 08:00:00+00:00",
+        "source": "gmail",
+        "content": "Anika: My admin export concern comes from the Finley account incident, the one Dev helped contain."
+      },
+      {
+        "timestamp": "2026-04-10 09:40:00+00:00",
+        "source": "slack",
+        "content": "#infra Dev: Ingest migration review moved to Monday 11:00 IST because Arun is out Tuesday."
+      },
+      {
+        "timestamp": "2026-04-10 11:20:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: If Cedric hasn't sent final procurement numbers by Thursday noon, nudge him again."
+      },
+      {
+        "timestamp": "2026-04-10 13:30:00+00:00",
+        "source": "whatsapp",
+        "content": "Sonal: If anyone sees a blue notebook, it is mine. Or maybe not mine."
+      },
+      {
+        "timestamp": "2026-04-10 15:31:00+00:00",
+        "source": "chrome_extension",
+        "content": "Saved link: essay about meeting notes."
+      },
+      {
+        "timestamp": "2026-04-10 17:49:00+00:00",
+        "source": "slack",
+        "content": "#uieng Dev: Aarav, can you send the sanitized diagram before the next sync?"
+      },
+      {
+        "timestamp": "2026-04-11 00:04:00+00:00",
+        "source": "calendar",
+        "content": "Focus block scheduled for Apr 14 12:30 IST."
+      },
+      {
+        "timestamp": "2026-04-11 04:15:00+00:00",
+        "source": "slack",
+        "content": "#legal Priya: Southridge clause 8 is approved now. The SOW is no longer blocked on legal."
+      },
+      {
+        "timestamp": "2026-04-11 05:35:00+00:00",
+        "source": "notion",
+        "content": "Add failure modes to the UIE proposal before Nina review."
+      },
+      {
+        "timestamp": "2026-04-11 07:15:00+00:00",
+        "source": "gmail",
+        "content": "Northstar ELT Assistant: Nina will discuss UIE risk at Apr 13 15:30 IST ELT prep if she receives the appendix first."
+      },
+      {
+        "timestamp": "2026-04-11 08:00:00+00:00",
+        "source": "gmail",
+        "content": "Northstar ELT Assistant: Please send Nina the UIE appendix at least one hour before ELT prep."
+      },
+      {
+        "timestamp": "2026-04-11 09:25:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Ravi will answer faster if the ask comes from Nina's thread, not a fresh DM."
+      },
+      {
+        "timestamp": "2026-04-11 11:45:00+00:00",
+        "source": "slack",
+        "content": "#product Maya: Need the empty-state copy choices by Tuesday morning or I will pick the safest default."
+      },
+      {
+        "timestamp": "2026-04-11 13:30:00+00:00",
+        "source": "calendar",
+        "content": "Calendar cancellation: Apr 12 UIE work block removed. Conflict with apartment maintenance visit."
+      },
+      {
+        "timestamp": "2026-04-11 14:36:00+00:00",
+        "source": "gmail",
+        "content": "Workspace digest: no action requested."
+      },
+      {
+        "timestamp": "2026-04-11 15:10:00+00:00",
+        "source": "slack",
+        "content": "#random Cedric: Monsoon clouds look cinematic from the east conference room."
+      },
+      {
+        "timestamp": "2026-04-11 17:13:00+00:00",
+        "source": "slack",
+        "content": "#random Sonal: Lunch is late today."
+      },
+      {
+        "timestamp": "2026-04-11 17:24:00+00:00",
+        "source": "notion",
+        "content": "Aarav does not want duplicate pings across Slack and WhatsApp."
+      },
+      {
+        "timestamp": "2026-04-11 19:27:00+00:00",
+        "source": "whatsapp",
+        "content": "Karan: Coffee machine is making the dramatic steam noise again."
+      },
+      {
+        "timestamp": "2026-04-12 04:20:00+00:00",
+        "source": "gmail",
+        "content": "Ravi: Data room access is waiting on external-safe diagrams, not on procurement anymore."
+      },
+      {
+        "timestamp": "2026-04-12 05:15:00+00:00",
+        "source": "gmail",
+        "content": "Southridge procurement: Please send final SOW redlines before Apr 14 negotiation."
+      },
+      {
+        "timestamp": "2026-04-12 06:30:00+00:00",
+        "source": "slack",
+        "content": "#demo Anika: Please follow up after the admin export demo with screenshots and role-permission notes."
+      },
+      {
+        "timestamp": "2026-04-12 07:20:00+00:00",
+        "source": "slack",
+        "content": "#ops Dev: Staging incident prevention section now has draft bullets; Aarav only needs to review and close."
+      },
+      {
+        "timestamp": "2026-04-12 08:50:00+00:00",
+        "source": "whatsapp",
+        "content": "Aarav: Upload reimbursement receipts from the Northstar trip before finance closes the April batch."
+      },
+      {
+        "timestamp": "2026-04-12 10:00:00+00:00",
+        "source": "whatsapp",
+        "content": "Mom: Karan said you are juggling too much this week. He can do pharmacy pickup, not school pickup."
+      },
+      {
+        "timestamp": "2026-04-12 11:30:00+00:00",
+        "source": "notion",
+        "content": "After UIE proposal delivery, create an internal FAQ from the objections Nina raises."
+      },
+      {
+        "timestamp": "2026-04-12 11:46:00+00:00",
+        "source": "slack",
+        "content": "#team Priya: Can we move standup by 30 minutes? Calendar is messy today."
+      },
+      {
+        "timestamp": "2026-04-12 13:45:00+00:00",
+        "source": "gmail",
+        "content": "Receipt from City Beans for INR 310."
+      },
+      {
+        "timestamp": "2026-04-12 15:00:00+00:00",
+        "source": "gmail",
+        "content": "Aarav to Rhea: For junior interviews, I want a debugging exercise before any system design talk."
+      },
+      {
+        "timestamp": "2026-04-13 00:09:00+00:00",
+        "source": "slack",
+        "content": "#random Nina: Which room has the least aggressive air conditioning?"
+      }
+    ],
+    "reasoning": {
+      "events_used": "Multiple messages from April 1 to April 12 detailing deadlines, content requirements, format preferences, procurement updates, diagram approvals, meeting schedules, and follow-up actions related to the UIE proposal.",
+      "why_matters": "These events provide a comprehensive timeline and detailed content and format requirements for the UIE proposal, including stakeholder preferences and dependencies, ensuring the summary is accurate and actionable.",
+      "ignored_info": "Social chatter, unrelated meetings, personal notes, and other project details not directly tied to the UIE proposal were excluded to maintain focus and signal density.",
+      "resolution_logic": "Chronological updates were used to identify the latest deadline (April 13, 15:00 IST) and the most current procurement estimate ($48.5k). Conflicting or outdated deadlines (April 10) were superseded by later messages. Preferences and requirements were consolidated from multiple sources to form a coherent summary.",
+      "uncertainty": "No explicit mention of the final format file type (e.g., PDF, doc) or the exact content length beyond 'one-page decision memo' was found. The status of final diagram approvals and appendix completeness as of April 13 morning is not explicitly confirmed."
+    }
+  }
+]

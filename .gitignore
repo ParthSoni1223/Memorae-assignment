@@ -8,15 +8,23 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Environment Variables
+# Environment Variables (contains API keys - never commit)
 .env
 
-# Markdown Files (Except README)
-*.md
-!README.md
+# Internal / Non-submission Markdown docs
+GEMINI.md
+MEMORY.md
+ASSESSMENT.md
+report.md
 
-# Project Specific Exclusions
-eval_report.json
-results.json
+# Design docs submitted separately (not via GitHub)
+DESIGN_DOC.md
+EVALUATION.md
+
+# Runtime Logs (regenerated on each run)
 telemetry_logs.json
 user_feedback.json
+
+# Debug / Scratch Scripts
+openi-test.py
+test_key.py
